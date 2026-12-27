@@ -11,7 +11,8 @@ const TEXT = {
     ],
     facts: [
       ["Created by", "Night (@NightN2)"],
-      ["Maps and art", "@FeeerLAT"],
+      ["Maps", "@FeeerLAT"],
+      ["Art", "Night, @FeeerLAT, SxbassGG and AI (see \"Who did what\" below)"],
       ["Music", "Night (@NightN2)"],
       ["Release", "February 2027"],
       ["Plays in", "Minecraft: Bedrock Edition"],
@@ -45,9 +46,52 @@ const TEXT = {
     ],
     ai: "Use of AI",
     aiText: [
-      "AI was used, at least a little, in almost every part of Night Games 1. Night directed the game and wrote its story and dialogue. Some textures, models and animations were made with AI.",
-      "@FeeerLAT led the maps and art, sometimes using AI-generated images as reference. Night composed all the music. For some tracks, AI suggested the key, chords, instruments and tempo.",
+      "AI was used, at least a little, in almost every part of Night Games 1. Night directed the game and wrote its story and dialogue. Many textures, models and animations were made with AI. What each person did is specified below.",
+      "@FeeerLAT built all the maps, sometimes using AI-generated images as reference. Night composed all the music. For some tracks, AI suggested the key, chords, instruments and tempo.",
       "Night wrote most of the code for the story and the core systems. AI built most of the secondary systems and found and fixed most bugs, following Night's instructions.",
+    ],
+    credits: "Who did what",
+    creditList: [
+      ["Night (@NightN2)", [
+        "Direction, story, dialogue and translations",
+        "All the music",
+        "Peter Jonson: model, texture and animations",
+        "TheEntity: animations",
+        "Actors and sellers: model, idle and walk animations",
+        "Computer, screen and bomb: models, textures and animations",
+        "Wooden door, volleyball, old climbing backpack and interaction outline",
+        "Player's hacking animation",
+        "Portraits of Saul, Night, System and TheEntity",
+        "Dialogue box, interface and menu icons",
+      ]],
+      ["@FeeerLAT", [
+        "All the maps and builds",
+        "Icons of the key and its shards, coin, pliers and screwdriver",
+      ]],
+      ["Night and @FeeerLAT", [
+        "TheEntity: model and texture",
+        "Abyss, cloud, glitch and teleportation blocks",
+      ]],
+      ["SxbassGG and AI", [
+        "Custom paintings",
+      ]],
+      ["Night and AI", [
+        "Spawn egg icons",
+      ]],
+      ["AI", [
+        "Matthew: model, texture, animation and portraits",
+        "Pirate: model, textures, animation and portraits",
+        "Portraits of Peter Jonson",
+        "TheEntity: glowing eyes",
+        "Actors and sellers: outfits and other animations",
+        "New climbing backpack",
+        "Ticket, VIP ticket and pendrive icons",
+        "Stars around the ship",
+        "Game icon, title and banner",
+      ]],
+      ["Minecraft", [
+        "Saul's model and texture, and the red fog block, are based on Minecraft's own",
+      ]],
     ],
     usage: "Using this material",
     usageText: [
@@ -67,7 +111,8 @@ const TEXT = {
     ],
     facts: [
       ["Creado por", "Night (@NightN2)"],
-      ["Mapas y arte", "@FeeerLAT"],
+      ["Mapas", "@FeeerLAT"],
+      ["Arte", "Night, @FeeerLAT, SxbassGG e IA (ver \"Quién hizo qué\" más abajo)"],
       ["Música", "Night (@NightN2)"],
       ["Lanzamiento", "Febrero de 2027"],
       ["Se juega en", "Minecraft: Bedrock Edition"],
@@ -101,9 +146,52 @@ const TEXT = {
     ],
     ai: "Uso de IA",
     aiText: [
-      "La IA se usó, al menos un poco, en casi todas las partes de Night Games 1. Night dirigió el juego y escribió su historia y sus diálogos. Algunas texturas, modelos y animaciones se hicieron con IA.",
-      "@FeeerLAT estuvo a cargo de los mapas y el arte, a veces usando imágenes generadas con IA como referencia. Night compuso toda la música. En algunas canciones, la IA sugirió la tonalidad, los acordes, los instrumentos y el tempo.",
+      "La IA se usó, al menos un poco, en casi todas las partes de Night Games 1. Night dirigió el juego y escribió su historia y sus diálogos. Muchas texturas, modelos y animaciones se hicieron con IA. Lo que hizo cada persona se especifica más abajo.",
+      "@FeeerLAT construyó todos los mapas, a veces usando imágenes generadas con IA como referencia. Night compuso toda la música. En algunas canciones, la IA sugirió la tonalidad, los acordes, los instrumentos y el tempo.",
       "Night escribió la mayor parte del código de la historia y de los sistemas principales. La IA creó la mayoría de los sistemas secundarios y encontró y corrigió la mayoría de los errores, siguiendo las instrucciones de Night.",
+    ],
+    credits: "Quién hizo qué",
+    creditList: [
+      ["Night (@NightN2)", [
+        "Dirección, historia, diálogos y traducciones",
+        "Toda la música",
+        "Peter Jonson: modelo, textura y animaciones",
+        "TheEntity: animaciones",
+        "Actores y vendedores: modelo y animaciones de reposo y de caminar",
+        "Computadora, pantalla y bomba: modelos, texturas y animaciones",
+        "Puerta de madera, pelota de vóley, mochila de escalada antigua y contorno de interacción",
+        "Animación de hackeo del jugador",
+        "Retratos de Saúl, Night, System y TheEntity",
+        "Cuadro de diálogo, interfaz e íconos del menú",
+      ]],
+      ["@FeeerLAT", [
+        "Todos los mapas y construcciones",
+        "Íconos de la llave y sus fragmentos, la moneda, los alicates y el destornillador",
+      ]],
+      ["Night y @FeeerLAT", [
+        "TheEntity: modelo y textura",
+        "Bloques de abismo, nube, glitch y teletransporte",
+      ]],
+      ["SxbassGG e IA", [
+        "Pinturas personalizadas",
+      ]],
+      ["Night e IA", [
+        "Íconos de los huevos generadores",
+      ]],
+      ["IA", [
+        "Matthew: modelo, textura, animación y retratos",
+        "Pirata: modelo, texturas, animación y retratos",
+        "Retratos de Peter Jonson",
+        "TheEntity: ojos brillantes",
+        "Actores y vendedores: vestuario y otras animaciones",
+        "Mochila de escalada nueva",
+        "Íconos del ticket, el ticket VIP y el pendrive",
+        "Estrellas alrededor del barco",
+        "Ícono, título y banner del juego",
+      ]],
+      ["Minecraft", [
+        "El modelo y la textura de Saúl y el bloque de niebla roja están basados en los de Minecraft",
+      ]],
     ],
     usage: "Uso de este material",
     usageText: [

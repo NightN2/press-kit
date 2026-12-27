@@ -50,6 +50,8 @@ figure{margin:0}figcaption{margin-top:10px;font-weight:500}
 #castList figcaption{margin-top:18px}
 #castList b{display:grid;place-items:center;height:140px;font-size:7rem;line-height:1;color:var(--soft)}
 #castList .grid:nth-of-type(n+2) img{height:140px}
+#creditList{columns:3;column-gap:clamp(28px,4vw,56px)}#creditList div{break-inside:avoid;padding-bottom:30px}#creditList h3{margin:0 0 10px}
+#creditList ul{margin:0;padding:0;list-style:none}#creditList li{margin-bottom:8px;line-height:1.45}
 #songList{margin:0;padding:0;list-style:none}
 #songList li{display:grid;grid-template-columns:44px 1fr auto auto;gap:4px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 #songList button{width:44px;height:44px;border:0;background:var(--panel);cursor:pointer;display:grid;place-items:center}
@@ -61,8 +63,8 @@ figure{margin:0}figcaption{margin-top:10px;font-weight:500}
 #zipList{gap:12px}
 footer p{margin:0 0 6px}
 footer{padding:24px var(--edge) 40px;color:var(--soft);font-size:.9375rem;max-width:1400px;margin:0 auto}
-@media(max-width:900px){.about,.pair{grid-template-columns:1fr}#trailerList{grid-template-columns:1fr}#shotList,#castList .grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){h1 img{height:auto;aspect-ratio:1}nav{position:static;gap:0 22px}nav div{margin-left:0;flex-basis:100%}section{scroll-margin-top:16px}#castList img,#castList .grid:nth-of-type(n+2) img,#castList b{height:96px}#castList b{font-size:5rem}#castList .grid:nth-of-type(1){gap:12px}#castList figure{padding:20px 12px 14px}.grid{gap:12px}#trailerList{gap:28px}}
+@media(max-width:900px){#creditList{columns:2}.about,.pair{grid-template-columns:1fr}#trailerList{grid-template-columns:1fr}#shotList,#castList .grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){#creditList{columns:1}h1 img{height:auto;aspect-ratio:1}nav{position:static;gap:0 22px}nav div{margin-left:0;flex-basis:100%}section{scroll-margin-top:16px}#castList img,#castList .grid:nth-of-type(n+2) img,#castList b{height:96px}#castList b{font-size:5rem}#castList .grid:nth-of-type(1){gap:12px}#castList figure{padding:20px 12px 14px}.grid{gap:12px}#trailerList{gap:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -85,6 +87,7 @@ footer{padding:24px var(--edge) 40px;color:var(--soft);font-size:.9375rem;max-wi
     <section id="studio"><h2 data-t="studio"></h2><div class="prose" data-p="studioText"></div></section>
     <section id="ai"><h2 data-t="ai"></h2><div class="prose" data-p="aiText"></div></section>
   </div>
+  <section id="credits"><h2 data-t="credits"></h2><div id="creditList"></div></section>
 </main>
 <footer><p data-t="copyright"></p><p data-t="disclaimer"></p><p data-t="privacy"></p></footer>
 <audio id="player" preload="none"></audio>
@@ -148,6 +151,8 @@ function show(next) {
     link.setAttribute("aria-label", `${t.download}: ${name}`);
     return make("li", {}, button, make("span", { textContent: name }), make("span", { textContent: time(length) }), link);
   }));
+  $("creditList").replaceChildren(...t.creditList.map(([who, things]) =>
+    make("div", {}, make("h3", { textContent: who }), make("ul", {}, ...things.map(textContent => make("li", { textContent }))))));
   drawSongs();
   try { localStorage.setItem("press-kit-language", lang); } catch {}
 }
