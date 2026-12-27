@@ -1,0 +1,138 @@
+// All the words on the press kit. Change the text between the quotes, save, and reload the page.
+// Leave a value as "" to hide it.
+const TEXT = {
+  en: {
+    pageTitle: "Night Games 1 press kit",
+    about: "About the game",
+    description: [
+      "Night Games 1 is a multiplayer UNDERTALE-like experience made in Minecraft: Bedrock Edition, with an original story, characters, and locations.",
+      "Players solve a series of treasure hunt puzzles. Some clues are given and others have to be found, and each one leads to the next place, object or step. Every puzzle is harder than the last, and one continuous story connects them all.",
+      "The game has four levels, and each one has its own minigame.",
+    ],
+    facts: [
+      ["Created by", "Night (@NightN2)"],
+      ["Maps and art", "@FeeerLAT"],
+      ["Music", "Night (@NightN2)"],
+      ["Release", "February 2027"],
+      ["Plays in", "Minecraft: Bedrock Edition"],
+      ["Languages", "English and Spanish"],
+      ["Code", "Open source (MIT) at release"],
+    ],
+    contact: "Contact",
+    links: "Links",
+    trailers: "Trailers",
+    trailerNames: ["First teaser", "Second teaser", "Third teaser"],
+    screenshots: "Screenshots",
+    openFull: "Open full size: screenshot",
+    characters: "Characters",
+    characterGroups: ["Main characters", "Secondary characters", "Enemies"],
+    characterNames: [
+      ["Saul", "Peter Jonson", "Matthew"],
+      ["VIP Seller", "Strange Seller", "Ladder Seller", "Computer"],
+      ["TheEntity", "Bomb", "The Risen", "Pirate"],
+    ],
+    music: "Music", play: "Play", pause: "Pause", download: "Download",
+    downloads: "Downloads",
+    downloadNames: ["Logos and art", "Screenshots", "Trailers", "Music"],
+    studio: "Night Productions",
+    studioText: [
+      "Night Productions makes story-driven multiplayer events that feel like stepping into another world, with characters and places of their own.",
+      "Night Games 1 is the result of two years of work. It follows two earlier Minecraft events, The Night Games and The Night Games 2. Night also plans to make a standalone game that tells the full story outside Minecraft.",
+    ],
+    access: "Who can play",
+    accessText: [
+      "Night Games 1 is still in development and isn't open to players yet. When it is published, everyone will be able to play it.",
+    ],
+    ai: "Use of AI",
+    aiText: [
+      "AI was used, at least a little, in almost every part of Night Games 1. Night directed the game and wrote its story and dialogue. Some textures, models and animations were made with AI.",
+      "@FeeerLAT led the maps and art, sometimes using AI-generated images as reference. Night composed all the music. For some tracks, AI suggested the key, chords, instruments and tempo.",
+      "Night wrote most of the code for the story and the core systems. AI built most of the secondary systems and found and fixed most bugs, following Night's instructions.",
+    ],
+    usage: "Using this material",
+    usageText: [
+      "You may use the logos, images, trailers and music from this press kit in articles, videos and streams about Night Games 1. Please credit Night Productions. Don't sell them or use them to suggest that we endorse something.",
+    ],
+    privacy: "Privacy: we don't collect any personal data. This page only remembers your language, on your own device. It is hosted on GitHub Pages, which logs visitors' IP addresses for security.",
+    copyright: "© 2024–2026 NightN2. Night Productions™. All rights reserved.",
+    disclaimer: "Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
+  },
+  es: {
+    pageTitle: "Kit de prensa de Night Games 1",
+    about: "Sobre el juego",
+    description: [
+      "Night Games 1 es una experiencia multijugador al estilo de UNDERTALE hecha en Minecraft: Bedrock Edition, con historia, personajes y lugares originales.",
+      "Los jugadores resuelven una serie de acertijos del estilo búsqueda del tesoro. Algunas pistas se dan y otras hay que encontrarlas, y cada una lleva al siguiente lugar, objeto o paso. Cada acertijo es más difícil que el anterior, y todos están unidos por una historia continua.",
+      "El juego tiene cuatro niveles, y cada uno tiene su propio minijuego.",
+    ],
+    facts: [
+      ["Creado por", "Night (@NightN2)"],
+      ["Mapas y arte", "@FeeerLAT"],
+      ["Música", "Night (@NightN2)"],
+      ["Lanzamiento", "Febrero de 2027"],
+      ["Se juega en", "Minecraft: Bedrock Edition"],
+      ["Idiomas", "Inglés y español"],
+      ["Código", "Abierto (MIT) al publicarse"],
+    ],
+    contact: "Contacto",
+    links: "Enlaces",
+    trailers: "Tráilers",
+    trailerNames: ["Primer teaser", "Segundo teaser", "Tercer teaser"],
+    screenshots: "Capturas de pantalla",
+    openFull: "Abrir en tamaño completo: captura",
+    characters: "Personajes",
+    characterGroups: ["Personajes principales", "Personajes secundarios", "Enemigos"],
+    characterNames: [
+      ["Saúl", "Peter Jonson", "Matthew"],
+      ["Vendedor VIP", "Vendedor extraño", "Vendedor de escaleras", "Computadora"],
+      ["TheEntity", "Bomba", "Los resucitados", "Pirata"],
+    ],
+    music: "Música", play: "Reproducir", pause: "Pausar", download: "Descargar",
+    downloads: "Descargas",
+    downloadNames: ["Logos y arte", "Capturas de pantalla", "Tráilers", "Música"],
+    studio: "Night Productions",
+    studioText: [
+      "Night Productions crea eventos multijugador guiados por historia en los que sientes que te adentraste en otro mundo, con personajes y escenarios propios.",
+      "Night Games 1 es el resultado de dos años de trabajo. Llega después de dos eventos anteriores en Minecraft, The Night Games y The Night Games 2. Night también planea hacer un juego propio, fuera de Minecraft, que cuente la historia completa.",
+    ],
+    access: "Quién puede jugar",
+    accessText: [
+      "Night Games 1 todavía está en desarrollo y aún no está abierto a jugadores. Cuando se publique, todos podrán jugarlo.",
+    ],
+    ai: "Uso de IA",
+    aiText: [
+      "La IA se usó, al menos un poco, en casi todas las partes de Night Games 1. Night dirigió el juego y escribió su historia y sus diálogos. Algunas texturas, modelos y animaciones se hicieron con IA.",
+      "@FeeerLAT estuvo a cargo de los mapas y el arte, a veces usando imágenes generadas con IA como referencia. Night compuso toda la música. En algunas canciones, la IA sugirió la tonalidad, los acordes, los instrumentos y el tempo.",
+      "Night escribió la mayor parte del código de la historia y de los sistemas principales. La IA creó la mayoría de los sistemas secundarios y encontró y corrigió la mayoría de los errores, siguiendo las instrucciones de Night.",
+    ],
+    usage: "Uso de este material",
+    usageText: [
+      "Puedes usar los logos, las imágenes, los tráilers y la música de este kit de prensa en artículos, videos y transmisiones sobre Night Games 1. Por favor, da crédito a Night Productions. No los vendas ni los uses para dar a entender que respaldamos algo.",
+    ],
+    privacy: "Privacidad: no recopilamos datos personales. Esta página solo recuerda tu idioma, en tu propio dispositivo. Está alojada en GitHub Pages, que registra las direcciones IP de los visitantes por seguridad.",
+    copyright: "© 2024–2026 NightN2. Night Productions™. Todos los derechos reservados.",
+    disclaimer: "Este no es un producto oficial de Minecraft. No está aprobado por Mojang o Microsoft ni asociado con ellos.",
+  },
+};
+const EMAIL = "nightn2.xyz@gmail.com";
+const LINKS = [
+  ["Discord", "https://www.discord.gg/CgYxsGEkz5"],
+  ["YouTube", "https://www.youtube.com/@night_productions_games"],
+];
+// Songs in page order: file name in media/ (also the English title), Spanish title, length in seconds.
+const SONGS = [
+  ["Freedom", "Libertad", 21],
+  ["Wind", "Viento", 30],
+  ["Where It All Began", "Donde todo comenzó", 127],
+  ["Their Home", "Su hogar", 72],
+  ["Achievements", "Logros", 72],
+  ["The Computer Took Control", "La computadora tomó el control", 72],
+  ["Something's Wrong", "Algo se encuentra mal", 16],
+  ["Hurry Up!", "¡Apresúrate!", 38],
+  ["Peter", "Peter", 24],
+  ["Welcome to the Stage", "Bienvenido al escenario", 32],
+  ["Welcome to the Void", "Bienvenido al vacío", 32],
+  ["Pirate's Waters", "Aguas de piratas", 36],
+  ["Good Night's Sleep", "Dulces sueños", 36],
+  ["All Gone", "Solo vacío", 72],
+];
