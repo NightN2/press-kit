@@ -39,7 +39,7 @@ dd a+a{margin-left:18px}
 dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-content:start}
 dt{color:var(--soft)}dd{margin:0;font-weight:500;min-width:0;overflow-wrap:anywhere}
 .grid{display:grid;gap:20px}
-#trailerList{grid-template-columns:repeat(3,1fr)}
+#trailerList{grid-template-columns:1fr 1fr}
 #shotList{grid-template-columns:repeat(3,1fr)}
 #castList .grid{grid-template-columns:repeat(4,1fr)}#castList .grid:nth-of-type(1){grid-template-columns:repeat(3,1fr)}#castList h3{margin:36px 0 16px}#castList h3:first-child{margin-top:0}
 video,#shotList img{aspect-ratio:16/9;object-fit:cover;background:#000}
@@ -101,7 +101,7 @@ const CAST = [
   ["theentity", "bomb", null, "pirate"],
 ];
 const ZIPS = ["logos-and-art", "screenshots", "trailers", "music"];
-const SIZES = { "logos-and-art": "2 MB", "screenshots": "17 MB", "trailers": "57 MB", "music": "16 MB" };
+const SIZES = { "logos-and-art": "2 MB", "screenshots": "17 MB", "trailers": "73 MB", "music": "16 MB" };
 const ICONS = { play: "M3 1l12 7-12 7z", pause: "M2 1h4v14H2zM10 1h4v14h-4z" };
 const $ = id => document.getElementById(id), player = $("player");
 let lang = "en", playing = -1;
